@@ -1,0 +1,631 @@
+"origin","destination","value"
+"1","Alabama","Arizona State",1
+"2","Alabama","Baylor",1
+"3","Alabama","Boston College",2
+"4","Alabama","Clemson",1
+"5","Alabama","Colorado",1
+"6","Alabama","Kansas",2
+"7","Alabama","Kansas State",1
+"8","Alabama","Kentucky",1
+"9","Alabama","Michigan",2
+"10","Alabama","NC State",1
+"11","Alabama","Nebraska",1
+"12","Alabama","North Carolina",1
+"13","Alabama","Notre Dame",1
+"14","Alabama","Ole Miss",1
+"15","Alabama","Penn State",1
+"16","Alabama","South Carolina",1
+"17","Alabama","Syracuse",1
+"18","Alabama","Tennessee",1
+"19","Alabama","Vanderbilt",1
+"20","Alabama","Virginia",1
+"21","Arizona","Kansas State",1
+"22","Arizona","North Carolina",1
+"23","Arizona","Tennessee",1
+"24","Arizona","Washington",3
+"25","Arizona State","Arizona",1
+"26","Arizona State","Baylor",1
+"27","Arizona State","UCLA",1
+"28","Arkansas","California",1
+"29","Arkansas","Kentucky",1
+"30","Arkansas","Michigan",2
+"31","Arkansas","North Carolina",1
+"32","Arkansas","Notre Dame",1
+"33","Arkansas","Oklahoma",1
+"34","Arkansas","Ole Miss",3
+"35","Arkansas","Purdue",4
+"36","Arkansas","SMU",1
+"37","Arkansas","Texas",1
+"38","Arkansas","UCLA",3
+"39","Arkansas","West Virginia",1
+"40","Auburn","Arkansas",1
+"41","Auburn","Baylor",1
+"42","Auburn","Colorado",1
+"43","Auburn","Iowa",1
+"44","Auburn","Kansas",2
+"45","Auburn","Mississippi State",1
+"46","Auburn","Oklahoma State",1
+"47","Auburn","Ole Miss",2
+"48","Auburn","Purdue",3
+"49","Auburn","Texas A&M",1
+"50","Auburn","Utah",1
+"51","Auburn","Virginia Tech",1
+"52","BYU","California",1
+"53","BYU","Miami",1
+"54","BYU","Michigan State",1
+"55","BYU","Oklahoma State",1
+"56","BYU","Purdue",1
+"57","BYU","UCF",1
+"58","BYU","Vanderbilt",1
+"59","Baylor","Florida",1
+"60","Baylor","Houston",1
+"61","Baylor","Louisville",1
+"62","Baylor","SMU",1
+"63","Boston College","Florida State",1
+"64","Boston College","Kansas State",1
+"65","Boston College","Purdue",1
+"66","Boston College","Syracuse",1
+"67","California","Georgia Tech",1
+"68","California","Houston",1
+"69","California","Indiana",2
+"70","California","Nebraska",2
+"71","California","Oklahoma",2
+"72","California","Rutgers",1
+"73","California","Stanford",1
+"74","California","Syracuse",1
+"75","California","TCU",1
+"76","California","Texas",1
+"77","California","UCLA",2
+"78","California","Utah",1
+"79","Cincinnati","Arkansas",1
+"80","Cincinnati","Miami",1
+"81","Cincinnati","Virginia",1
+"82","Cincinnati","Wake Forest",1
+"83","Clemson","Arizona State",1
+"84","Clemson","Georgia Tech",1
+"85","Clemson","Kentucky",1
+"86","Clemson","Michigan",1
+"87","Clemson","Ole Miss",1
+"88","Clemson","Virginia Tech",1
+"89","Colorado","Alabama",1
+"90","Colorado","Georgia Tech",1
+"91","Colorado","Indiana",1
+"92","Colorado","Mississippi State",1
+"93","Colorado","North Carolina",1
+"94","Colorado","Oklahoma State",1
+"95","Colorado","Rutgers",1
+"96","Colorado","South Carolina",1
+"97","Colorado","Stanford",1
+"98","Colorado","Tennessee",1
+"99","Colorado","Texas A&M",1
+"100","Colorado","Texas Tech",1
+"101","Duke","Baylor",1
+"102","Duke","Tennessee",1
+"103","Florida","Alabama",1
+"104","Florida","Arkansas",1
+"105","Florida","LSU",2
+"106","Florida","North Carolina",3
+"107","Florida","Texas A&M",1
+"108","Florida","UCF",1
+"109","Florida State","Arkansas",2
+"110","Florida State","Colorado",1
+"111","Florida State","Florida",1
+"112","Florida State","Illinois",1
+"113","Florida State","LSU",2
+"114","Florida State","Maryland",2
+"115","Florida State","Michigan State",1
+"116","Florida State","Mississippi State",1
+"117","Florida State","Missouri",1
+"118","Florida State","North Carolina",1
+"119","Florida State","Oklahoma",1
+"120","Florida State","Oregon",1
+"121","Florida State","Pittsburgh",1
+"122","Florida State","South Carolina",1
+"123","Florida State","Syracuse",1
+"124","Florida State","UCLA",1
+"125","Georgia","Miami",1
+"126","Georgia","Michigan",1
+"127","Georgia","Mississippi State",1
+"128","Georgia","Missouri",1
+"129","Georgia","Nebraska",1
+"130","Georgia","Purdue",3
+"131","Georgia","Syracuse",1
+"132","Georgia","Texas A&M",2
+"133","Georgia","USC",1
+"134","Georgia Tech","Arizona",1
+"135","Georgia Tech","Arkansas",1
+"136","Georgia Tech","Auburn",2
+"137","Georgia Tech","Kansas",1
+"138","Georgia Tech","Stanford",1
+"139","Georgia Tech","Texas Tech",1
+"140","Georgia Tech","UCF",1
+"141","Georgia Tech","Wake Forest",1
+"142","Houston","Arizona State",1
+"143","Houston","Florida State",1
+"144","Houston","LSU",1
+"145","Houston","Louisville",1
+"146","Houston","Miami",1
+"147","Houston","Purdue",1
+"148","Houston","TCU",1
+"149","Houston","Texas A&M",1
+"150","Houston","Texas Tech",1
+"151","Illinois","Colorado",1
+"152","Illinois","Georgia",1
+"153","Illinois","Kansas",1
+"154","Illinois","Kentucky",1
+"155","Illinois","Rutgers",1
+"156","Illinois","Virginia",1
+"157","Illinois","Washington",1
+"158","Indiana","Iowa State",1
+"159","Indiana","Michigan",1
+"160","Indiana","Mississippi State",1
+"161","Indiana","UCF",1
+"162","Indiana","UCLA",1
+"163","Iowa","Kansas",1
+"164","Iowa","Minnesota",1
+"165","Iowa","Missouri",1
+"166","Iowa","Syracuse",1
+"167","Iowa State","Arizona State",2
+"168","Iowa State","Baylor",1
+"169","Iowa State","Northwestern",1
+"170","Iowa State","Texas A&M",1
+"171","Iowa State","Virginia Tech",1
+"172","Kansas","Arizona",1
+"173","Kansas","Colorado",1
+"174","Kansas","SMU",1
+"175","Kansas State","Arizona",1
+"176","Kansas State","Colorado",1
+"177","Kansas State","Wake Forest",1
+"178","Kansas State","Washington",1
+"179","Kentucky","Arizona State",1
+"180","Kentucky","Kansas",1
+"181","Kentucky","LSU",1
+"182","Kentucky","Louisville",1
+"183","Kentucky","Minnesota",1
+"184","Kentucky","Mississippi State",1
+"185","Kentucky","Nebraska",1
+"186","Kentucky","Purdue",1
+"187","Kentucky","South Carolina",1
+"188","Kentucky","UCLA",1
+"189","Kentucky","USC",1
+"190","Kentucky","Virginia",1
+"191","Kentucky","Wisconsin",1
+"192","LSU","Auburn",1
+"193","LSU","Houston",1
+"194","LSU","Miami",1
+"195","LSU","Oklahoma State",1
+"196","LSU","Ole Miss",2
+"197","LSU","Syracuse",1
+"198","LSU","TCU",2
+"199","LSU","UCF",1
+"200","LSU","Utah",1
+"201","LSU","West Virginia",1
+"202","LSU","Wisconsin",1
+"203","Louisville","Baylor",1
+"204","Louisville","Florida",1
+"205","Louisville","Notre Dame",1
+"206","Louisville","Oklahoma State",1
+"207","Louisville","Oregon",1
+"208","Louisville","Pittsburgh",1
+"209","Louisville","SMU",1
+"210","Louisville","South Carolina",1
+"211","Louisville","Syracuse",1
+"212","Louisville","UCLA",2
+"213","Louisville","Virginia",2
+"214","Louisville","Wisconsin",1
+"215","Maryland","Arkansas",1
+"216","Maryland","Auburn",2
+"217","Maryland","Colorado",1
+"218","Maryland","Indiana",2
+"219","Maryland","Kentucky",1
+"220","Maryland","Mississippi State",1
+"221","Maryland","Ole Miss",1
+"222","Maryland","Texas",1
+"223","Maryland","UCF",1
+"224","Maryland","Wisconsin",1
+"225","Miami","Alabama",1
+"226","Miami","California",1
+"227","Miami","Georgia",2
+"228","Miami","Oklahoma State",1
+"229","Miami","SMU",2
+"230","Miami","UCLA",1
+"231","Miami","Virginia",1
+"232","Miami","Wisconsin",1
+"233","Michigan","Arizona",1
+"234","Michigan","BYU",1
+"235","Michigan","Baylor",1
+"236","Michigan","Boston College",1
+"237","Michigan","Florida",1
+"238","Michigan","Indiana",1
+"239","Michigan","Missouri",1
+"240","Michigan","North Carolina",1
+"241","Michigan","Penn State",1
+"242","Michigan","Pittsburgh",1
+"243","Michigan","Purdue",1
+"244","Michigan","UCF",1
+"245","Michigan","UCLA",1
+"246","Michigan State","Arkansas",1
+"247","Michigan State","Miami",1
+"248","Michigan State","Mississippi State",1
+"249","Michigan State","North Carolina",1
+"250","Michigan State","Northwestern",1
+"251","Michigan State","UCLA",1
+"252","Minnesota","Louisville",1
+"253","Minnesota","North Carolina",1
+"254","Minnesota","Northwestern",1
+"255","Minnesota","Ohio State",1
+"256","Mississippi State","California",1
+"257","Mississippi State","LSU",1
+"258","Mississippi State","Louisville",1
+"259","Mississippi State","Missouri",1
+"260","Mississippi State","Nebraska",1
+"261","Mississippi State","Purdue",1
+"262","Mississippi State","Texas A&M",1
+"263","Mississippi State","Texas Tech",1
+"264","Mississippi State","Utah",1
+"265","Mississippi State","Vanderbilt",1
+"266","Mississippi State","West Virginia",1
+"267","Missouri","Arkansas",1
+"268","Missouri","Michigan",1
+"269","Missouri","NC State",1
+"270","Missouri","Nebraska",1
+"271","Missouri","North Carolina",1
+"272","Missouri","Northwestern",1
+"273","Missouri","Ole Miss",1
+"274","Missouri","SMU",1
+"275","Missouri","South Carolina",1
+"276","Missouri","Utah",1
+"277","Missouri","West Virginia",1
+"278","NC State","California",1
+"279","NC State","Indiana",1
+"280","NC State","LSU",1
+"281","NC State","Louisville",1
+"282","NC State","Miami",1
+"283","NC State","Mississippi State",1
+"284","NC State","South Carolina",1
+"285","NC State","Texas A&M",1
+"286","NC State","USC",1
+"287","NC State","West Virginia",1
+"288","Nebraska","Arizona State",1
+"289","Nebraska","Florida State",2
+"290","Nebraska","Kansas",1
+"291","Nebraska","Kansas State",1
+"292","Nebraska","Kentucky",2
+"293","Nebraska","LSU",1
+"294","Nebraska","Minnesota",1
+"295","Nebraska","NC State",1
+"296","Nebraska","Oklahoma State",2
+"297","Nebraska","Ole Miss",1
+"298","Nebraska","Purdue",1
+"299","Nebraska","Texas A&M",1
+"300","Nebraska","Virginia",1
+"301","North Carolina","Clemson",1
+"302","North Carolina","Florida State",2
+"303","North Carolina","Georgia Tech",2
+"304","North Carolina","Illinois",1
+"305","North Carolina","Maryland",1
+"306","North Carolina","NC State",1
+"307","North Carolina","Notre Dame",1
+"308","North Carolina","Ohio State",2
+"309","North Carolina","Oklahoma State",1
+"310","North Carolina","Penn State",1
+"311","North Carolina","Pittsburgh",1
+"312","North Carolina","Purdue",1
+"313","North Carolina","Syracuse",1
+"314","North Carolina","Texas",1
+"315","North Carolina","Texas Tech",1
+"316","North Carolina","UCF",1
+"317","North Carolina","Vanderbilt",1
+"318","North Carolina","Virginia Tech",1
+"319","North Carolina","West Virginia",3
+"320","Northwestern","Baylor",1
+"321","Northwestern","Colorado",1
+"322","Northwestern","LSU",1
+"323","Northwestern","NC State",1
+"324","Northwestern","Oregon",1
+"325","Northwestern","Purdue",1
+"326","Notre Dame","California",2
+"327","Notre Dame","Houston",1
+"328","Notre Dame","Indiana",1
+"329","Notre Dame","Nebraska",1
+"330","Notre Dame","Syracuse",1
+"331","Notre Dame","Tennessee",1
+"332","Notre Dame","USC",1
+"333","Notre Dame","Virginia",1
+"334","Ohio State","Baylor",1
+"335","Ohio State","California",1
+"336","Ohio State","Cincinnati",1
+"337","Ohio State","Indiana",1
+"338","Ohio State","Kansas State",2
+"339","Ohio State","Pittsburgh",1
+"340","Ohio State","Texas",1
+"341","Ohio State","UCF",1
+"342","Ohio State","UCLA",1
+"343","Ohio State","Virginia",1
+"344","Ohio State","Wisconsin",1
+"345","Oklahoma","Arkansas",1
+"346","Oklahoma","Auburn",1
+"347","Oklahoma","Colorado",1
+"348","Oklahoma","Duke",1
+"349","Oklahoma","Florida State",1
+"350","Oklahoma","Kansas State",1
+"351","Oklahoma","Kentucky",1
+"352","Oklahoma","LSU",2
+"353","Oklahoma","Louisville",1
+"354","Oklahoma","Maryland",1
+"355","Oklahoma","Mississippi State",1
+"356","Oklahoma","Nebraska",1
+"357","Oklahoma","Oklahoma State",1
+"358","Oklahoma","Pittsburgh",1
+"359","Oklahoma","SMU",1
+"360","Oklahoma","UCF",2
+"361","Oklahoma","UCLA",2
+"362","Oklahoma","Utah",1
+"363","Oklahoma","Washington",1
+"364","Oklahoma","West Virginia",1
+"365","Oklahoma State","Arkansas",1
+"366","Oklahoma State","Auburn",1
+"367","Oklahoma State","BYU",1
+"368","Oklahoma State","Houston",1
+"369","Oklahoma State","Kansas",1
+"370","Oklahoma State","Minnesota",1
+"371","Oklahoma State","North Carolina",2
+"372","Oklahoma State","Oklahoma",1
+"373","Oklahoma State","Oklahoma State",1
+"374","Oklahoma State","Ole Miss",2
+"375","Oklahoma State","Vanderbilt",1
+"376","Oklahoma State","Virginia Tech",1
+"377","Ole Miss","Arkansas",1
+"378","Ole Miss","Colorado",1
+"379","Ole Miss","Florida State",1
+"380","Ole Miss","Georgia Tech",1
+"381","Ole Miss","Indiana",1
+"382","Ole Miss","Mississippi State",1
+"383","Ole Miss","Oklahoma State",1
+"384","Ole Miss","Oregon",1
+"385","Ole Miss","UCF",1
+"386","Ole Miss","UCLA",2
+"387","Oregon","Arizona State",1
+"388","Oregon","Arkansas",1
+"389","Oregon","Baylor",2
+"390","Oregon","California",1
+"391","Oregon","Pittsburgh",1
+"392","Oregon","UCLA",1
+"393","Oregon","Utah",1
+"394","Oregon","Washington",1
+"395","Penn State","California",1
+"396","Penn State","Georgia Tech",1
+"397","Penn State","Kansas State",1
+"398","Penn State","Missouri",1
+"399","Penn State","North Carolina",2
+"400","Penn State","Ole Miss",1
+"401","Penn State","Rutgers",1
+"402","Penn State","USC",1
+"403","Penn State","Washington",1
+"404","Pittsburgh","Arkansas",1
+"405","Pittsburgh","Indiana",1
+"406","Pittsburgh","Kansas State",1
+"407","Pittsburgh","UCF",1
+"408","Pittsburgh","UCLA",1
+"409","Pittsburgh","Virginia Tech",1
+"410","Purdue","Arizona State",2
+"411","Purdue","Baylor",1
+"412","Purdue","California",1
+"413","Purdue","Clemson",1
+"414","Purdue","Illinois",1
+"415","Purdue","Iowa",1
+"416","Purdue","Kansas State",1
+"417","Purdue","Louisville",1
+"418","Purdue","Minnesota",3
+"419","Purdue","Mississippi State",1
+"420","Purdue","NC State",1
+"421","Purdue","Nebraska",1
+"422","Purdue","North Carolina",1
+"423","Purdue","Northwestern",1
+"424","Purdue","Ohio State",1
+"425","Purdue","Oklahoma State",1
+"426","Purdue","Oregon",1
+"427","Purdue","SMU",2
+"428","Purdue","Texas",1
+"429","Purdue","Texas Tech",1
+"430","Purdue","USC",1
+"431","Purdue","Virginia",1
+"432","Rutgers","Florida State",1
+"433","Rutgers","Louisville",1
+"434","Rutgers","Miami",1
+"435","SMU","California",1
+"436","SMU","Kentucky",1
+"437","SMU","Northwestern",1
+"438","SMU","West Virginia",1
+"439","South Carolina","Auburn",1
+"440","South Carolina","Georgia Tech",1
+"441","South Carolina","Kansas",1
+"442","South Carolina","North Carolina",2
+"443","South Carolina","Oklahoma State",1
+"444","South Carolina","South Carolina",1
+"445","South Carolina","Syracuse",2
+"446","South Carolina","Wake Forest",1
+"447","Stanford","Arizona",1
+"448","Stanford","Arkansas",2
+"449","Stanford","Auburn",1
+"450","Stanford","BYU",2
+"451","Stanford","Mississippi State",1
+"452","Stanford","Missouri",1
+"453","Stanford","Northwestern",1
+"454","Stanford","Oklahoma",2
+"455","Stanford","Texas",1
+"456","Stanford","Texas Tech",1
+"457","Syracuse","Kansas",1
+"458","Syracuse","Minnesota",1
+"459","Syracuse","Penn State",1
+"460","Syracuse","SMU",1
+"461","Syracuse","Texas",1
+"462","Syracuse","UCF",2
+"463","Syracuse","USC",1
+"464","Syracuse","Virginia",1
+"465","TCU","Colorado",1
+"466","TCU","Miami",1
+"467","TCU","Oklahoma State",1
+"468","TCU","Purdue",1
+"469","Tennessee","Cincinnati",1
+"470","Tennessee","Colorado",2
+"471","Tennessee","Florida State",2
+"472","Tennessee","Indiana",1
+"473","Tennessee","Louisville",1
+"474","Tennessee","Maryland",1
+"475","Tennessee","Miami",1
+"476","Tennessee","Mississippi State",1
+"477","Tennessee","North Carolina",1
+"478","Tennessee","UCLA",1
+"479","Tennessee","Vanderbilt",1
+"480","Tennessee","Virginia",1
+"481","Tennessee","Virginia Tech",1
+"482","Tennessee","West Virginia",1
+"483","Texas","Arizona",2
+"484","Texas","BYU",1
+"485","Texas","California",1
+"486","Texas","Kansas",1
+"487","Texas","LSU",1
+"488","Texas","Miami",1
+"489","Texas","Mississippi State",2
+"490","Texas","Texas A&M",1
+"491","Texas","Vanderbilt",1
+"492","Texas","West Virginia",1
+"493","Texas A&M","Alabama",1
+"494","Texas A&M","Arkansas",1
+"495","Texas A&M","Baylor",1
+"496","Texas A&M","Cincinnati",1
+"497","Texas A&M","Colorado",1
+"498","Texas A&M","Georgia",1
+"499","Texas A&M","Houston",1
+"500","Texas A&M","LSU",1
+"501","Texas A&M","Mississippi State",1
+"502","Texas A&M","Penn State",2
+"503","Texas A&M","Pittsburgh",1
+"504","Texas A&M","South Carolina",1
+"505","Texas A&M","Texas Tech",1
+"506","Texas A&M","USC",1
+"507","Texas A&M","Utah",1
+"508","Texas A&M","West Virginia",1
+"509","Texas Tech","Arizona",1
+"510","Texas Tech","California",1
+"511","Texas Tech","Houston",1
+"512","Texas Tech","Michigan State",2
+"513","Texas Tech","NC State",1
+"514","Texas Tech","Stanford",1
+"515","Texas Tech","Vanderbilt",1
+"516","UCF","Arkansas",2
+"517","UCF","Florida State",2
+"518","UCF","Georgia",1
+"519","UCF","Georgia Tech",1
+"520","UCF","Indiana",1
+"521","UCF","Iowa State",1
+"522","UCF","Kentucky",1
+"523","UCF","Minnesota",1
+"524","UCF","Purdue",1
+"525","UCF","Stanford",1
+"526","UCF","Texas Tech",1
+"527","UCF","UCLA",1
+"528","UCF","USC",1
+"529","UCF","Washington",1
+"530","UCLA","Colorado",1
+"531","UCLA","Florida",1
+"532","UCLA","Kansas",1
+"533","UCLA","Maryland",1
+"534","UCLA","Minnesota",2
+"535","UCLA","North Carolina",1
+"536","UCLA","Oklahoma State",3
+"537","UCLA","SMU",1
+"538","UCLA","Stanford",1
+"539","UCLA","Tennessee",1
+"540","USC","Auburn",1
+"541","USC","Florida State",2
+"542","USC","Georgia",2
+"543","USC","Kansas State",1
+"544","USC","Kentucky",2
+"545","USC","Louisville",1
+"546","USC","Notre Dame",1
+"547","USC","Oregon",2
+"548","USC","Penn State",1
+"549","USC","Purdue",1
+"550","USC","Texas Tech",1
+"551","USC","Utah",1
+"552","USC","Washington",1
+"553","Utah","Alabama",1
+"554","Utah","Arizona",1
+"555","Utah","BYU",2
+"556","Utah","California",1
+"557","Utah","Duke",1
+"558","Utah","Houston",1
+"559","Utah","Louisville",1
+"560","Utah","Purdue",1
+"561","Utah","Texas",1
+"562","Utah","UCLA",1
+"563","Utah","USC",2
+"564","Utah","Virginia",1
+"565","Utah","Washington",1
+"566","Vanderbilt","Florida State",2
+"567","Vanderbilt","Georgia",1
+"568","Vanderbilt","Minnesota",1
+"569","Vanderbilt","Oklahoma State",1
+"570","Vanderbilt","Utah",1
+"571","Vanderbilt","Wake Forest",1
+"572","Virginia","Mississippi State",1
+"573","Virginia","Northwestern",1
+"574","Virginia","Notre Dame",1
+"575","Virginia","Oklahoma State",1
+"576","Virginia Tech","Auburn",1
+"577","Virginia Tech","Cincinnati",1
+"578","Virginia Tech","LSU",2
+"579","Virginia Tech","Missouri",1
+"580","Virginia Tech","Notre Dame",1
+"581","Virginia Tech","Oklahoma State",1
+"582","Virginia Tech","Purdue",1
+"583","Virginia Tech","UCF",3
+"584","Virginia Tech","Vanderbilt",2
+"585","Virginia Tech","Wake Forest",1
+"586","Wake Forest","Auburn",1
+"587","Wake Forest","Boston College",1
+"588","Wake Forest","Florida State",1
+"589","Wake Forest","Iowa",1
+"590","Wake Forest","Maryland",1
+"591","Wake Forest","Michigan State",1
+"592","Wake Forest","Missouri",1
+"593","Wake Forest","NC State",1
+"594","Wake Forest","Ole Miss",1
+"595","Wake Forest","Purdue",1
+"596","Wake Forest","South Carolina",1
+"597","Wake Forest","Stanford",1
+"598","Wake Forest","Texas Tech",1
+"599","Wake Forest","Virginia Tech",1
+"600","Washington","California",2
+"601","Washington","Minnesota",2
+"602","Washington","North Carolina",4
+"603","Washington","Syracuse",1
+"604","Washington","TCU",1
+"605","Washington","Texas A&M",1
+"606","Washington","UCF",1
+"607","Washington","Utah",1
+"608","Washington","West Virginia",1
+"609","West Virginia","Alabama",1
+"610","West Virginia","Arizona",1
+"611","West Virginia","Boston College",1
+"612","West Virginia","Illinois",2
+"613","West Virginia","Kansas",1
+"614","West Virginia","Missouri",2
+"615","West Virginia","Ohio State",2
+"616","West Virginia","Ole Miss",1
+"617","West Virginia","UCF",1
+"618","West Virginia","Virginia Tech",4
+"619","Wisconsin","Arizona",1
+"620","Wisconsin","California",1
+"621","Wisconsin","Cincinnati",2
+"622","Wisconsin","Houston",1
+"623","Wisconsin","Illinois",3
+"624","Wisconsin","Indiana",1
+"625","Wisconsin","Iowa State",1
+"626","Wisconsin","Miami",1
+"627","Wisconsin","Michigan State",1
+"628","Wisconsin","Notre Dame",1
+"629","Wisconsin","SMU",1
+"630","Wisconsin","Stanford",1
